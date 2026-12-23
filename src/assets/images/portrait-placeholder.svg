@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#d8d2c9"/>
+      <stop offset="100%" stop-color="#b8b1a7"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#f6f1ea" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.08"/>
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="600" height="800" rx="0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="600" height="800" fill="url(#bg)"/>
+    <!-- subtle backdrop shapes -->
+    <ellipse cx="300" cy="320" rx="220" ry="260" fill="#cfc8be" opacity="0.6"/>
+    <ellipse cx="300" cy="720" rx="320" ry="180" fill="#c5beb3" opacity="0.5"/>
+    <!-- shoulders -->
+    <path d="M90 820 C120 640 190 590 270 560 C290 552 310 552 330 560 C410 590 480 640 510 820 Z" fill="#8a857d"/>
+    <!-- neck -->
+    <path d="M265 470 C265 520 275 555 300 575 C325 555 335 520 335 470 L335 430 L265 430 Z" fill="#9a948b"/>
+    <!-- face -->
+    <ellipse cx="300" cy="340" rx="118" ry="145" fill="#a8a29a"/>
+    <!-- hair -->
+    <path d="M185 340 C185 240 225 175 300 165 C375 175 415 240 415 340 C415 300 405 255 385 235 C365 210 340 200 300 195 C260 200 235 210 215 235 C195 255 185 300 185 340 Z" fill="#5a5652"/>
+    <path d="M182 350 C175 320 178 270 200 235 C225 195 262 175 300 170 C338 175 375 195 400 235 C422 270 425 320 418 350 C410 330 405 290 395 265 C380 230 350 215 300 212 C250 215 220 230 205 265 C195 290 190 330 182 350 Z" fill="#4a4642"/>
+    <!-- ears -->
+    <ellipse cx="182" cy="345" rx="16" ry="24" fill="#9e9890"/>
+    <ellipse cx="418" cy="345" rx="16" ry="24" fill="#9e9890"/>
+    <!-- subtle facial features -->
+    <path d="M255 320 Q275 312 295 320" fill="none" stroke="#7a7570" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M305 320 Q325 312 345 320" fill="none" stroke="#7a7570" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M270 370 Q285 378 300 380 Q315 378 330 370" fill="none" stroke="#7a7570" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M300 330 L296 365 Q300 372 304 365 Z" fill="#8f8a84" opacity="0.6"/>
+    <circle cx="275" cy="340" r="4" fill="#5f5b57"/>
+    <circle cx="325" cy="340" r="4" fill="#5f5b57"/>
+    <!-- collar suggestion -->
+    <path d="M240 590 L300 640 L360 590 L390 620 L300 700 L210 620 Z" fill="#7a7670" opacity="0.5"/>
+    <!-- grain -->
+    <rect width="600" height="800" fill="#888" opacity="0.08" filter="url(#grain)"/>
+    <!-- bottom fade to bg -->
+    <rect width="600" height="800" fill="url(#fade)"/>
+    <!-- caption -->
+    <text x="300" y="745" font-family="Georgia,serif" font-size="18" fill="#5f5c56" text-anchor="middle" letter-spacing="6">YOUR PORTRAIT</text>
+    <text x="300" y="770" font-family="Arial,sans-serif" font-size="10" fill="#7a7670" text-anchor="middle" letter-spacing="3">REPLACE WITH PHOTO</text>
+  </g>
+</svg>
